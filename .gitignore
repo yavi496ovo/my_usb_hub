@@ -1,0 +1,12 @@
+CH32V307VCT/obj/
+CH32V307VCT/build/
+CH32V307VCT/Debug/
+CH32V307VCT/Release/
+CH32V307VCT/Core/build/
+*.elf
+*.hex
+*.lst
+*.map
+*.siz
+*.o
+*.d
